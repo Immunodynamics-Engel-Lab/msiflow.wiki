@@ -1,4 +1,3 @@
-# Example Data
 Example and result data of every workflow is provided on Zenodo:
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.11913042.svg)](https://doi.org/10.5281/zenodo.11913042)
