@@ -28,7 +28,9 @@ Each workflow contains parameters which can be adjusted in a configuration file 
 | model | categorical | `XGBoost` | select a classification model from the following: `XGBoost`, `LGBoost`, `AdaBoost`, `CatBoost`, `GBoost`, `RandomForest` |
 | img_channels | string | `''` | comma-separated list of image channels to classify in the TIF stacks (leave this string empty if image channels are provided as individual TIF files)|
 | multiclass | boolean | `True` | set to True to perform multi-classification if you have multiple image channels/classes |
-| class_balancing_method | categorical |  `weights` | select a method to account for class imbalance from the following:  |
+| class_balancing_method | categorical |  `weights` | if your classes are unevenly distributed select a method to tackle class imbalance from the following:  `smote`, `undersample`, `oversample`, `weights` else select `standard` to not use any class imbalance methods|
+| num_top_feat | numeric | `10` | number of top features to plot from classification model |
+| save_ion_imgs | boolean | `False` | set to True to save the ion images of top discriminative features |
 
 ## MSI IF Registration Workflow
 ToDo
