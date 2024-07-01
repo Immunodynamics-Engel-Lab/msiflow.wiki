@@ -12,7 +12,15 @@ Each workflow contains parameters which can be adjusted in a configuration file 
 | img_channels_to_segment | string | `1` | comma-separated list of image channels to segment in the TIF stacks  |
 
 ## Molecular Heterogeneity Workflow
-ToDo
+| Parameter | Type | Default Value | Description |
+| --------- | ---- | ------------- | ----------- |
+| dot_size | | | |
+| metric | | | |
+| n_neighbors | | | |
+| min_dist | | | |
+| use_model | | | |
+| min_samples | | | |
+| min_cluster_size | | | |
 
 ## Molecular Signatures Workflow
 ToDo
