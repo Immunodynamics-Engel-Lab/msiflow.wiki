@@ -1,5 +1,7 @@
 # Parameters
-Each workflow contains parameters which can be adjusted in a configuration file or in the graphical user interface of msiFlow.
+Each workflow contains parameters which can be adjusted in a configuration file or in the graphical user interface of msiFlow. Every workflow directory contains a data subfolder with an example **config.yaml**.
+
+**Important note:** One common parameter of all workflows is `data` which defines the path to the input files. This parameter is only intended for the **local version** of msiFlow. In the Docker version the data path is specified in the command which launches the graphical user interface or the command which executes a workflow using the command-line interface. Therefore don't change this parameter in the Docker version!
 
 ## IF Segmentation Workflow
 | Parameter | Type | Default Value | Description |
