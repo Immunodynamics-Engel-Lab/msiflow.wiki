@@ -7,7 +7,7 @@ Each workflow contains parameters which can be adjusted in a configuration file 
 | Parameter | Type | Default Value | Description |
 | --------- | ---- | ------------- | ----------- |
 | threshold_algorithm | categorical | `otsu` | select a thresholding algorithm for segmentation from the following: `otsu` `yen` `isodata` `mean` `minimum` `triangle`|
-| gauss_sigma | numeric  | `1` | sigma of Gaussian filter  |
+| gauss_sigma | numeric  | `1` | sigma of Gaussian filter (increase for more smoothing) |
 | min_size | numeric  | `10` | min. object size in pixels in the segmentation |
 | img_channels_to_segment | string | `1` | comma-separated list of image channels to segment in the TIF stacks  |
 
@@ -30,13 +30,21 @@ Each workflow contains parameters which can be adjusted in a configuration file 
 | multiclass | boolean | `True` | set to True to perform multi-classification if you have multiple image channels/classes |
 | class_balancing_method | categorical |  `weights` | if your classes are unevenly distributed select a method to tackle class imbalance from the following:  `smote`, `undersample`, `oversample`, `weights` else select `standard` to not use any class imbalance methods|
 | num_top_feat | numeric | `10` | number of top features to plot from classification model |
-| save_ion_imgs | boolean | `False` | set to True to save the ion images of top features |
-| save_umap_imgs | boolean | `True` | set to True to save the UMAP images of top features (requires *umap_data.csv* in input folder)|
+| save_ion_imgs | boolean | `False` | set to `True` to save the ion images of top features |
+| save_umap_imgs | boolean | `True` | set to `True` to save the UMAP images of top features (requires *umap_data.csv* in input folder)|
 | n_folds | numeric | `0` | to perform stratified k-fold cross-validation set the number of folds or set to 0 to not perform cross-validation (time-consuming) |
-| annotate | boolean | `True` | set to True to annotate molecules (requires *annotation.csv* in input folder)|
+| annotate | boolean | `True` | set to `True` to annotate molecules (requires *annotation.csv* in input folder)|
 
 ## MSI IF Registration Workflow
-ToDo
+| Parameter | Type | Default Value | Description |
+| --------- | ---- | ------------- | ----------- |
+| radius | numeric | `100` | radius of rolling-ball background subtraction |
+| sigma | numeric | `1` | sigma of Gaussian filter (increase for more smoothing) |
+| lower_perc | percentage | `0.0` | lower percentage of intensity values which should be suppressed for contrast enhancement |
+| upper_perc | percentage | `99.9` | upper percentage of intensity values which should be suppressed for contrast enhancement |
+| af_chan | numeric | `1` | image slice number of TIF stack containing the autofluorescence image |
+| mask_val_chan | numeric | `2` | image slice number of TIF stack containing the mask which is used for validating the registration result (requires a mask provided in input folder for MSI) |
+
 
 ## MSI Preprocessing Workflow
 ToDo
