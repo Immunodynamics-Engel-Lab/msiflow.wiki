@@ -30,7 +30,10 @@ Each workflow contains parameters which can be adjusted in a configuration file 
 | multiclass | boolean | `True` | set to True to perform multi-classification if you have multiple image channels/classes |
 | class_balancing_method | categorical |  `weights` | if your classes are unevenly distributed select a method to tackle class imbalance from the following:  `smote`, `undersample`, `oversample`, `weights` else select `standard` to not use any class imbalance methods|
 | num_top_feat | numeric | `10` | number of top features to plot from classification model |
-| save_ion_imgs | boolean | `False` | set to True to save the ion images of top discriminative features |
+| save_ion_imgs | boolean | `False` | set to True to save the ion images of top features |
+| save_umap_imgs | boolean | `True` | set to True to save the UMAP images of top features (requires *umap_data.csv* in input folder)|
+| n_folds | numeric | `0` | to perform stratified k-fold cross-validation set the number of folds or set to 0 to not perform cross-validation (time-consuming) |
+| annotate | boolean | `True` | set to True to annotate molecules (requires *annotation.csv* in input folder)|
 
 ## MSI IF Registration Workflow
 ToDo
