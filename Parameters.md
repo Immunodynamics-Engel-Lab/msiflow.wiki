@@ -50,7 +50,11 @@ Each workflow contains parameters which can be adjusted in a configuration file 
 ToDo
 
 ## MSI Segmentation Workflow
-ToDo
+| Parameter | Type | Default Value | Description |
+| --------- | ---- | ------------- | ----------- |
+| multi_sample | boolean | `False` | set to `True` to perform multi-sample segmentation, set to `False` to perform segmentation on each sample individually |
+| dot_size | numeric | `1` | dot size of scatter plots |
+| dim_reduction method | categorical | `umap` | select a method for dimensionality reduction from the following: `pca` `t-sne` `umap` or set to `''` to not perform dimensionality reduction |
 
 ## Region Group Analysis Workflow
 ToDo
