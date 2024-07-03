@@ -65,7 +65,7 @@ Each workflow contains parameters which can be adjusted in a configuration file 
 ### Peak Alignment
 | Parameter | Type | Default Value | Description |
 | --------- | ---- | ------------- | ----------- |
-| num_pixel_percentage | percentage | `80` | percentage of pixels to consider for building common m/z vector |
+| num_pixel_percentage | percentage | `100` | percentage of pixels to consider for building common m/z vector (decrease this value if you have low RAM) |
 | mz_resolution | numeric| `0.005` | bin size in Da of histogram which is used to build common m/z vector |
 | pixel_percentage | percentage | `3` | min. percentage of m/z to form common m/z vector |
 | max_shift | numeric | `0.01` | max. shift in Da to shift peaks |
