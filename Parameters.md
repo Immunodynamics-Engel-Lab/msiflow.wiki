@@ -47,7 +47,14 @@ Each workflow contains parameters which can be adjusted in a configuration file 
 
 
 ## MSI Preprocessing Workflow
-ToDo
+### Smoothing and Peak Picking
+| Parameter | Type | Default Value | Description |
+| --------- | ---- | ------------- | ----------- |
+| snr | numeric | `3` | signal-to-noise threshold for peaks |
+| smooth | binary | `1` | set to `1` to enable Savitzky-Golay smoothing and set to `0` to disable Savitzky-Golay smoothing |
+| window | numeric | `11` | length of the Savitzky-Golay filter window |
+| order | numeric | `3` | order of the polynomial of Savitzky-Golay filter |
+
 
 ## MSI Segmentation Workflow
 | Parameter | Type | Default Value | Description |
