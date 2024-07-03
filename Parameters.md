@@ -54,7 +54,62 @@ Each workflow contains parameters which can be adjusted in a configuration file 
 | smooth | binary | `1` | set to `1` to enable Savitzky-Golay smoothing and set to `0` to disable Savitzky-Golay smoothing |
 | window | numeric | `11` | length of the Savitzky-Golay filter window |
 | order | numeric | `3` | order of the polynomial of Savitzky-Golay filter |
-
+### Peak Alignment
+| Parameter | Type | Default Value | Description |
+| --------- | ---- | ------------- | ----------- |
+| num_pixel_percentage | percentage | `80` | percentage of pixels to consider for building common m/z vector |
+| mz_resolution | numeric| `0.005` | bin size in Da of histogram which is used to build common m/z vector |
+| pixel_percentage | percentage | `3` | min. percentage of m/z to form common m/z vector |
+| max_shift | numeric | `0.01` | max. shift in Da to shift peaks |
+### Matrix Removal
+| Parameter | Type | Default Value | Description |
+| --------- | ---- | ------------- | ----------- |
+| clustering | boolean | `True` | set to `True to use clustering for matrix/off-tissue identification |
+| dim_reduction | categorical | `umap` | select a method to reduce spectra from the following: `umap`, `t-sne` or `pca |
+| n_components | numeric | `2` | number of components of dim. reduction |
+| metric | categorical | `cosine` | select a UMAP distance metric from the following: `euclidean` `chebyshev` `cosine` `correlation` |
+| n_neighbors | numeric | `100` | size of local neighborhood UMAP will look at |
+| min_dist | numeric | `0.0` | min. distance apart that points are allowed to be in low dim. representation (UMAP) |
+| cluster_algorithm | categorical | `hdbscan` | select a cluster algorithm to cluster the low-dim. representation from the following: `hierarchical` `k-means` `gaussian_mixture` `hdbscan` |
+| min_cluster_size | numeric | `100` | min. size of an HDBSCAN cluster |
+| min_samples | numeric | `500` | min. number of neighbors to a core point |
+| matrix_corr_thr | percentage | `0.7` | clusters with this Spearman correlation threshold to the initial off-tissue cluster are combined to an extended matrix cluster |
+| pixel_perc_thr | percentage | `30` | pixel percentage threshold of clusters to extend off-tissue cluster |
+| matrix_postproc | boolean | `True` | set to `True` for post-processing of the matrix/off-tissue image |
+| pixel_removal | boolean | `True` | set to `True` to remove matrix/off-tissue pixels from each dataset |
+| matrix_subtraction | boolean | `False` | set to `True` to subtract the mean matrix spectrum from each pixel spectrum |
+| num_matrix_peaks | numeric | `0` | set number of top matrix peaks to remove |
+| matrix_peak_removal | boolean | `False` | set to `True` to remove matrix peaks |
+| matrix_mzs | list | `''` | list of known matrix m/z values |
+### Intra-Normalisation
+| Parameter | Type | Default Value | Description |
+| --------- | ---- | ------------- | ----------- |
+| method | categorial | `mfc` | select a method from the following: `mfc` `sum` `mean` |
+### Inter-Normalisation
+| Parameter | Type | Default Value | Description |
+| --------- | ---- | ------------- | ----------- |
+| method | categorial | `mfc` | select a method from the following: `mfc` `sum` `mean` |
+### Peak Filtering
+| Parameter | Type | Default Value | Description |
+| --------- | ---- | ------------- | ----------- |
+| sum | categorical | `max` | select a method to summarize the spatial coherence over all samples from the following: `min` `mean` `max` |
+| thr | numeric | `500` | filter peaks based on this defined spatial coherence threshold |
+### Sample Outlier Detection
+| Parameter | Type | Default Value | Description |
+| --------- | ---- | ------------- | ----------- |
+| n_neighbors | numeric | `10` | size of local neighborhood UMAP will look at |
+| min_cluster_size | numeric | `5000` | min. size of an HDBSCAN cluster |
+| min_samples | numeric | `1000` | min. number of neighbors to a core point |
+| cluster_thr | percentage | `70` | cluster pixel percentage which must be covered by one sample to be considered a sample-specific cluster (SSC) |
+| sample_thr | percentage | `70` | sample pixel percentage which must be covered by SSC pixels to be considered a sample outlier |
+| remove_scc | boolean | `True` | set to `True` to remove SSC pixels |
+### De-isotoping
+| Parameter | Type | Default Value | Description |
+| --------- | ---- | ------------- | ----------- |
+| tolerance | numeric | `0.01` | the tolerance used to match isotopic peaks |
+| min_isotopes | numeric | `2` | min. number of isotopic peaks |
+| max_isotopes | numeric | `6` | max. number of isotopic peaks |
+| openMS | boolean | `True` | set to `True` to use openMS routine |
 
 ## MSI Segmentation Workflow
 | Parameter | Type | Default Value | Description |
