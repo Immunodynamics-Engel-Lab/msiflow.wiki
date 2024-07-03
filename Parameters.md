@@ -122,7 +122,7 @@ Each workflow contains parameters which can be adjusted in a configuration file 
 | n_neighbors | numerical | `15` | size of local neighborhood UMAP will look at |
 | min_dist | numerical | `0.0` | min. distance apart that point are allowed to be in low dim. UMAP representation|
 | clustering method | categorical | `k-means` | select a clustering algorithm from the following: `hierarchical` `k-means` `gaussian_mixture` `hdbscan` `SA` where `SA` performs spatial k-means (only applicable in single-sample segmentation) |
-| n_clusters | numeric | `3`| number of clusters (applicable for `k-means``gaussian_mixture` `hierarchical`)|
+| n_clusters | numeric | `3`| number of clusters (applicable for `k-means` `gaussian_mixture` `hierarchical`)|
 | min_cluster_size | numeric | `100` | min. size of an HDBSCAN cluster |
 | min_samples | numeric | `5` | min. number of neighbors to a core point in HDBSCAN clustering |
 
