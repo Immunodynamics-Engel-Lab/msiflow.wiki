@@ -47,6 +47,14 @@ Each workflow contains parameters which can be adjusted in a configuration file 
 
 
 ## MSI Preprocessing Workflow
+### General
+| Parameter | Type | Default Value | Description |
+| --------- | ---- | ------------- | ----------- |
+| matrix_removal | boolean | `True` | set to `True` to apply matrix removal |
+| peak_filtering | boolean | `True` | set to `True` to apply peak filtering |
+| norm | boolean | `True` | set to `True` to apply normalisation |
+| outlier_removal | boolean | `False` | set to `True` to apply outlier removal |
+| deisotoping | boolean | `True` | set to `True` to apply deisotoping |
 ### Smoothing and Peak Picking
 | Parameter | Type | Default Value | Description |
 | --------- | ---- | ------------- | ----------- |
