@@ -66,4 +66,12 @@ ToDo
 
 
 ## Region Group Analysis Workflow
-ToDo
+| Parameter | Type | Default Value | Description |
+| --------- | ---- | ------------- | ----------- |
+| annotate | boolean | `True` | set to `True` to annotate molecules (requires *annotation.csv* in input folder) |
+| method | categorical | `mean` | select a method from the following to summarize the spectra in defined regions: `mean` `median` |
+| fold_change_thr | numeric | `1.0` | absolute log2 fold change threshold to define regulated molecules (value between 0.0 and 1.0) |
+| infected_grp | string | `UPEC` | name of the infected group (must be provided in the file names) |
+| control_grp | string | `control` | name of the control group (must be provided in the file names) |
+| save_ion_imgs | boolean | `True` | set to `True` to save ion images of regulated molecules |
+| row_norm | boolean | `True` | set to `True` to perform row normalization for the heatmap |
