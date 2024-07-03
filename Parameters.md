@@ -18,9 +18,9 @@ Each workflow contains parameters which can be adjusted in a configuration file 
 | metric | categorical | `cosine` | select a UMAP distance metric from the following: `euclidean` `chebyshev` `cosine` `correlation` |
 | n_neighbors | numerical | `3` |  size of local neighborhood UMAP will look at |
 | min_dist | numerical | `0.0` | min. distance apart that point are allowed to be in low dim. UMAP representation|
-| use_model | boolean | False | set to True to use a pre-trained UMAP model|
-| min_samples | numeric | 30 | min. number of neighbors to a core point in HDBSCAN clustering |
-| min_cluster_size | numeric | 500 | min. size of an HDBSCAN cluster |
+| use_model | boolean | `False` | set to True to use a pre-trained UMAP model|
+| min_samples | numeric | `30` | min. number of neighbors to a core point in HDBSCAN clustering |
+| min_cluster_size | numeric | `500` | min. size of an HDBSCAN cluster |
 
 ## Molecular Signatures Workflow
 | Parameter | Type | Default Value | Description |
@@ -55,6 +55,15 @@ ToDo
 | multi_sample | boolean | `False` | set to `True` to perform multi-sample segmentation, set to `False` to perform segmentation on each sample individually |
 | dot_size | numeric | `1` | dot size of scatter plots |
 | dim_reduction method | categorical | `umap` | select a method for dimensionality reduction from the following: `pca` `t-sne` `umap` or set to `''` to not perform dimensionality reduction |
+| n_components | numeric | `2` | number of components to reduce the data |
+| metric | categorical | `cosine` | select a UMAP distance metric from the following: `euclidean` `chebyshev` `cosine` `correlation` |
+| n_neighbors | numerical | `15` | size of local neighborhood UMAP will look at |
+| min_dist | numerical | `0.0` | min. distance apart that point are allowed to be in low dim. UMAP representation|
+| clustering method | categorical | `k-means` | select a clustering algorithm from the following: `hierarchical` `k-means` `gaussian_mixture` `hdbscan` `SA` where `SA` performs spatial k-means (only applicable in single-sample segmentation) |
+| n_clusters | numeric | `3`| number of clusters (applicable for `k-means``gaussian_mixture` `hierarchical`)|
+| min_cluster_size | numeric | `100` | min. size of an HDBSCAN cluster |
+| min_samples | numeric | `5` | min. number of neighbors to a core point in HDBSCAN clustering |
+
 
 ## Region Group Analysis Workflow
 ToDo
