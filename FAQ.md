@@ -1,5 +1,5 @@
 # General
-## How can I start a workflow from a specific part?
+### How can I start a workflow from a specific part?
 Based on the input files, the workflow will automatically determine which rules to run. For example, if you want the pre-processing workflow to start running from the matrix removal part, your input directory should only contain the output files from peak picking and alignment.
 
 # Graphical User Interface
