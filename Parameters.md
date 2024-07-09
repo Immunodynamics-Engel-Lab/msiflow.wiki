@@ -42,7 +42,7 @@ Each workflow contains parameters which can be adjusted in a configuration file 
 | sigma | numeric | `1` | sigma of Gaussian filter (increase for more smoothing) |
 | lower_perc | percentage | `0.0` | lower percentage of intensity values which should be suppressed for contrast enhancement |
 | upper_perc | percentage | `99.9` | upper percentage of intensity values which should be suppressed for contrast enhancement |
-| af_chan | numeric | `1` | image slice number of TIF stack containing the autofluorescence image |
+| af_chan | numeric | `1` | image number/channel containing the autofluorescence image after image stack creation (generated in alphabetical order) |
 | mask_val_chan | numeric | `2` | image slice number of TIF stack containing the mask which is used for validating the registration result (requires a mask provided in input folder for MSI) |
 
 
